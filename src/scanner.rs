@@ -20,8 +20,7 @@ impl<'a> Scanner<'a> {
         }
     }
     /// 次の値を取り出します
-    pub fn next(&mut self) -> Option<&str> {
+    pub fn next(&mut self) {
         self.pos += 1;
-        self.peek()
     }
 }
