@@ -1,5 +1,6 @@
 fn main() {
-    let text = "8 / 4";
-    let result = rd_parse::evaluate(text);
+    let text = "( 4 + 4 ) * 2";
+    let mut eval = rd_parse::Evaluate::new(text);
+    let result = eval.run();
     println!("{text} = {result}");
 }
